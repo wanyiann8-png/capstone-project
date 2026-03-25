@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Smartphone",
+      "price": 25000,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/150",
+      "description": "A powerful smartphone with great features",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Laptop",
+      "price": 75000,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/150",
+      "description": "High performance laptop for work and study",
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Sneakers",
+      "price": 3500,
+      "category": "Fashion",
+      "image": "https://via.placeholder.com/150",
+      "description": "Comfortable and stylish sneakers",
+      "inStock": false
+    },
+    {
+      "id": 4,
+      "name": "Backpack",
+      "price": 2000,
+      "category": "Accessories",
+      "image": "https://via.placeholder.com/150",
+      "description": "Durable backpack for everyday use",
+      "inStock": true
+    }
+  ]
+}
