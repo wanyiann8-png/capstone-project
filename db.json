@@ -1,40 +1,286 @@
 {
-  "products": [
+  "categories": [
     {
       "id": 1,
-      "name": "Smartphone",
-      "price": 25000,
-      "category": "Electronics",
-      "image": "https://via.placeholder.com/150",
-      "description": "A powerful smartphone with great features",
-      "inStock": true
+      "name": "Phones & Tablets",
+      "slug": "phones-tablets"
     },
     {
       "id": 2,
-      "name": "Laptop",
-      "price": 75000,
-      "category": "Electronics",
-      "image": "https://via.placeholder.com/150",
-      "description": "High performance laptop for work and study",
-      "inStock": true
+      "name": "Computers",
+      "slug": "computers"
     },
     {
       "id": 3,
-      "name": "Sneakers",
-      "price": 3500,
-      "category": "Fashion",
-      "image": "https://via.placeholder.com/150",
-      "description": "Comfortable and stylish sneakers",
-      "inStock": false
+      "name": "Home Appliances",
+      "slug": "home-appliances"
     },
     {
       "id": 4,
-      "name": "Backpack",
-      "price": 2000,
-      "category": "Accessories",
-      "image": "https://via.placeholder.com/150",
-      "description": "Durable backpack for everyday use",
-      "inStock": true
+      "name": "Fashion",
+      "slug": "fashion"
+    },
+    {
+      "id": 5,
+      "name": "Accessories",
+      "slug": "accessories"
+    },
+    {
+      "id": 6,
+      "name": "Groceries",
+      "slug": "groceries"
+    },
+    {
+      "id": 7,
+      "name": "Health & Beauty",
+      "slug": "health-beauty"
+    },
+    {
+      "id": 8,
+      "name": "Office & Stationery",
+      "slug": "office-stationery"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Samsung Galaxy A15",
+      "price": 24500,
+      "categoryId": 1,
+      "image": "data:image/avif;base64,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",
+      "description": "Affordable Android smartphone with a good display and reliable battery life.",
+      "brand": "Samsung",
+      "sku": "PHN-001",
+      "inStock": true,
+      "stockQuantity": 14
+    },
+    {
+      "id": 2,
+      "name": "Tecno Spark 20",
+      "price": 18999,
+      "categoryId": 1,
+      "image": "https://via.placeholder.com/150?text=Tecno+Spark+20",
+      "description": "Popular budget smartphone suitable for everyday browsing, calls, and social media.",
+      "brand": "Tecno",
+      "sku": "PHN-002",
+      "inStock": true,
+      "stockQuantity": 22
+    },
+    {
+      "id": 3,
+      "name": "Redmi Note 13",
+      "price": 29999,
+      "categoryId": 1,
+      "image": "https://via.placeholder.com/150?text=Redmi+Note+13",
+      "description": "Mid-range smartphone with strong performance and a quality camera setup.",
+      "brand": "Xiaomi",
+      "sku": "PHN-003",
+      "inStock": true,
+      "stockQuantity": 10
+    },
+    {
+      "id": 4,
+      "name": "Lenovo IdeaPad 3",
+      "price": 68500,
+      "categoryId": 2,
+      "image": "https://via.placeholder.com/150?text=Lenovo+IdeaPad+3",
+      "description": "Reliable laptop for students, office work, and remote learning.",
+      "brand": "Lenovo",
+      "sku": "CMP-001",
+      "inStock": true,
+      "stockQuantity": 8
+    },
+    {
+      "id": 5,
+      "name": "HP ProBook 440",
+      "price": 89999,
+      "categoryId": 2,
+      "image": "https://via.placeholder.com/150?text=HP+ProBook+440",
+      "description": "Business laptop with solid performance for productivity and professional use.",
+      "brand": "HP",
+      "sku": "CMP-002",
+      "inStock": true,
+      "stockQuantity": 5
+    },
+    {
+      "id": 6,
+      "name": "Logitech Wireless Mouse",
+      "price": 1800,
+      "categoryId": 5,
+      "image": "https://via.placeholder.com/150?text=Wireless+Mouse",
+      "description": "Comfortable wireless mouse for office work and home setups.",
+      "brand": "Logitech",
+      "sku": "ACC-001",
+      "inStock": true,
+      "stockQuantity": 30
+    },
+    {
+      "id": 7,
+      "name": "HP 64GB Flash Disk",
+      "price": 950,
+      "categoryId": 5,
+      "image": "https://via.placeholder.com/150?text=Flash+Disk",
+      "description": "Portable flash drive for storing documents, videos, and backups.",
+      "brand": "HP",
+      "sku": "ACC-002",
+      "inStock": true,
+      "stockQuantity": 40
+    },
+    {
+      "id": 8,
+      "name": "Ramtons 2-Slice Toaster",
+      "price": 4200,
+      "categoryId": 3,
+      "image": "https://via.placeholder.com/150?text=Toaster",
+      "description": "Compact kitchen toaster suitable for quick breakfast preparation.",
+      "brand": "Ramtons",
+      "sku": "APP-001",
+      "inStock": true,
+      "stockQuantity": 11
+    },
+    {
+      "id": 9,
+      "name": "Nunix Electric Kettle 1.8L",
+      "price": 1850,
+      "categoryId": 3,
+      "image": "https://via.placeholder.com/150?text=Electric+Kettle",
+      "description": "Fast boiling electric kettle ideal for tea, coffee, and daily home use.",
+      "brand": "Nunix",
+      "sku": "APP-002",
+      "inStock": true,
+      "stockQuantity": 18
+    },
+    {
+      "id": 10,
+      "name": "Vitron 32 Inch Digital TV",
+      "price": 17800,
+      "categoryId": 3,
+      "image": "https://via.placeholder.com/150?text=Vitron+TV",
+      "description": "Entry-level digital TV for home entertainment and free-to-air channels.",
+      "brand": "Vitron",
+      "sku": "APP-003",
+      "inStock": false,
+      "stockQuantity": 0
+    },
+    {
+      "id": 11,
+      "name": "Men's Official Shirt",
+      "price": 2200,
+      "categoryId": 4,
+      "image": "https://via.placeholder.com/150?text=Official+Shirt",
+      "description": "Smart official shirt suitable for work, events, and formal wear.",
+      "brand": "Fashion Hub",
+      "sku": "FSH-001",
+      "inStock": true,
+      "stockQuantity": 16
+    },
+    {
+      "id": 12,
+      "name": "Women's Ankara Dress",
+      "price": 3500,
+      "categoryId": 4,
+      "image": "https://via.placeholder.com/150?text=Ankara+Dress",
+      "description": "Stylish Ankara dress inspired by popular local fashion trends.",
+      "brand": "AfriStyle",
+      "sku": "FSH-002",
+      "inStock": true,
+      "stockQuantity": 9
+    },
+    {
+      "id": 13,
+      "name": "Canvas School Backpack",
+      "price": 1800,
+      "categoryId": 5,
+      "image": "https://via.placeholder.com/150?text=Backpack",
+      "description": "Durable everyday backpack for school, work, and travel.",
+      "brand": "Safari Gear",
+      "sku": "ACC-003",
+      "inStock": true,
+      "stockQuantity": 20
+    },
+    {
+      "id": 14,
+      "name": "Maize Flour 2kg",
+      "price": 165,
+      "categoryId": 6,
+      "image": "https://via.placeholder.com/150?text=Maize+Flour",
+      "description": "Staple unga suitable for preparing ugali at home.",
+      "brand": "Jogoo",
+      "sku": "GRC-001",
+      "inStock": true,
+      "stockQuantity": 50
+    },
+    {
+      "id": 15,
+      "name": "Sunflower Cooking Oil 1L",
+      "price": 340,
+      "categoryId": 6,
+      "image": "https://via.placeholder.com/150?text=Cooking+Oil",
+      "description": "Everyday cooking oil for home and small restaurant use.",
+      "brand": "Fresh Fri",
+      "sku": "GRC-002",
+      "inStock": true,
+      "stockQuantity": 35
+    },
+    {
+      "id": 16,
+      "name": "Brookside Long Life Milk 500ml",
+      "price": 75,
+      "categoryId": 6,
+      "image": "https://via.placeholder.com/150?text=Milk",
+      "description": "Long life milk for tea, porridge, and daily household use.",
+      "brand": "Brookside",
+      "sku": "GRC-003",
+      "inStock": true,
+      "stockQuantity": 60
+    },
+    {
+      "id": 17,
+      "name": "Nice & Lovely Body Lotion",
+      "price": 420,
+      "categoryId": 7,
+      "image": "https://via.placeholder.com/150?text=Body+Lotion",
+      "description": "Moisturizing body lotion for everyday skincare.",
+      "brand": "Nice & Lovely",
+      "sku": "HBT-001",
+      "inStock": true,
+      "stockQuantity": 25
+    },
+    {
+      "id": 18,
+      "name": "Softcare Baby Diapers Medium",
+      "price": 980,
+      "categoryId": 7,
+      "image": "https://via.placeholder.com/150?text=Diapers",
+      "description": "Comfortable baby diapers designed for dryness and convenience.",
+      "brand": "Softcare",
+      "sku": "HBT-002",
+      "inStock": true,
+      "stockQuantity": 12
+    },
+    {
+      "id": 19,
+      "name": "Counter Book A4 200 Pages",
+      "price": 180,
+      "categoryId": 8,
+      "image": "https://via.placeholder.com/150?text=Counter+Book",
+      "description": "A4 counter book for school, office records, and note taking.",
+      "brand": "Text Book Centre",
+      "sku": "STA-001",
+      "inStock": true,
+      "stockQuantity": 45
+    },
+    {
+      "id": 20,
+      "name": "Bic Ballpoint Pens Pack",
+      "price": 120,
+      "categoryId": 8,
+      "image": "https://via.placeholder.com/150?text=Pens",
+      "description": "Pack of reliable ballpoint pens for school and office use.",
+      "brand": "Bic",
+      "sku": "STA-002",
+      "inStock": true,
+      "stockQuantity": 70
     }
   ]
 }
