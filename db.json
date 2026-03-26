@@ -1,53 +1,53 @@
 {
   "categories": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Phones & Tablets",
       "slug": "phones-tablets"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Computers",
       "slug": "computers"
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Home Appliances",
       "slug": "home-appliances"
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Fashion",
       "slug": "fashion"
     },
     {
-      "id": 5,
+      "id": "5",
       "name": "Accessories",
       "slug": "accessories"
     },
     {
-      "id": 6,
+      "id": "6",
       "name": "Groceries",
       "slug": "groceries"
     },
     {
-      "id": 7,
+      "id": "7",
       "name": "Health & Beauty",
       "slug": "health-beauty"
     },
     {
-      "id": 8,
+      "id": "8",
       "name": "Office & Stationery",
       "slug": "office-stationery"
     }
   ],
   "products": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Samsung Galaxy A15",
       "price": 24500,
       "categoryId": 1,
-      "image": "https://via.placeholder.com/150?text=Galaxy+A15",
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a15-lte-.jpg",
       "description": "Affordable Android smartphone with a good display and reliable battery life.",
       "brand": "Samsung",
       "sku": "PHN-001",
@@ -55,11 +55,11 @@
       "stockQuantity": 14
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Tecno Spark 20",
       "price": 18999,
       "categoryId": 1,
-      "image": "https://via.placeholder.com/150?text=Tecno+Spark+20",
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/tecno-spark-20.jpg",
       "description": "Popular budget smartphone suitable for everyday browsing, calls, and social media.",
       "brand": "Tecno",
       "sku": "PHN-002",
@@ -67,11 +67,11 @@
       "stockQuantity": 22
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Redmi Note 13",
       "price": 29999,
       "categoryId": 1,
-      "image": "https://via.placeholder.com/150?text=Redmi+Note+13",
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-13-5g.jpg",
       "description": "Mid-range smartphone with strong performance and a quality camera setup.",
       "brand": "Xiaomi",
       "sku": "PHN-003",
@@ -79,11 +79,11 @@
       "stockQuantity": 10
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Lenovo IdeaPad 3",
       "price": 68500,
       "categoryId": 2,
-      "image": "https://via.placeholder.com/150?text=Lenovo+IdeaPad+3",
+      "image": "https://takashi.co.ke/wp-content/uploads/ideapad-3-ci7-14-3-min-1.webp",
       "description": "Reliable laptop for students, office work, and remote learning.",
       "brand": "Lenovo",
       "sku": "CMP-001",
@@ -91,35 +91,35 @@
       "stockQuantity": 8
     },
     {
-      "id": 5,
+      "id": "5",
       "name": "HP ProBook 440",
       "price": 89999,
       "categoryId": 2,
-      "image": "https://via.placeholder.com/150?text=HP+ProBook+440",
+      "image": "https://www.ictshop.co.ke/wp-content/uploads/2022/12/Artboard-1-copy-2@300x-100-48-1.jpg",
       "description": "Business laptop with solid performance for productivity and professional use.",
       "brand": "HP",
       "sku": "CMP-002",
-      "inStock": true,
-      "stockQuantity": 5
+      "inStock": false,
+      "stockQuantity": 0
     },
     {
-      "id": 6,
+      "id": "6",
       "name": "Logitech Wireless Mouse",
       "price": 1800,
       "categoryId": 5,
-      "image": "https://via.placeholder.com/150?text=Wireless+Mouse",
+      "image": "https://resource.logitech.com/w_416,h_312,ar_4:3,c_pad,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4/gallery/mx-master-4-graphite-software-angle-gallery-7.png",
       "description": "Comfortable wireless mouse for office work and home setups.",
       "brand": "Logitech",
       "sku": "ACC-001",
       "inStock": true,
-      "stockQuantity": 30
+      "stockQuantity": 28
     },
     {
-      "id": 7,
+      "id": "7",
       "name": "HP 64GB Flash Disk",
       "price": 950,
       "categoryId": 5,
-      "image": "https://via.placeholder.com/150?text=Flash+Disk",
+      "image": "data:image/avif;base64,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",
       "description": "Portable flash drive for storing documents, videos, and backups.",
       "brand": "HP",
       "sku": "ACC-002",
@@ -127,23 +127,23 @@
       "stockQuantity": 40
     },
     {
-      "id": 8,
+      "id": "8",
       "name": "Ramtons 2-Slice Toaster",
       "price": 4200,
       "categoryId": 3,
-      "image": "https://via.placeholder.com/150?text=Toaster",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuREUO1b2_kztNEHJE98w0pRxfmiXVyoHCww&s",
       "description": "Compact kitchen toaster suitable for quick breakfast preparation.",
       "brand": "Ramtons",
       "sku": "APP-001",
-      "inStock": true,
-      "stockQuantity": 11
+      "inStock": false,
+      "stockQuantity": 0
     },
     {
-      "id": 9,
+      "id": "9",
       "name": "Nunix Electric Kettle 1.8L",
       "price": 1850,
       "categoryId": 3,
-      "image": "https://via.placeholder.com/150?text=Electric+Kettle",
+      "image": "data:image/webp;base64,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",
       "description": "Fast boiling electric kettle ideal for tea, coffee, and daily home use.",
       "brand": "Nunix",
       "sku": "APP-002",
@@ -151,11 +151,11 @@
       "stockQuantity": 18
     },
     {
-      "id": 10,
+      "id": "10",
       "name": "Vitron 32 Inch Digital TV",
       "price": 17800,
       "categoryId": 3,
-      "image": "https://via.placeholder.com/150?text=Vitron+TV",
+      "image": "data:image/webp;base64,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",
       "description": "Entry-level digital TV for home entertainment and free-to-air channels.",
       "brand": "Vitron",
       "sku": "APP-003",
@@ -163,11 +163,11 @@
       "stockQuantity": 0
     },
     {
-      "id": 11,
+      "id": "11",
       "name": "Men's Official Shirt",
       "price": 2200,
       "categoryId": 4,
-      "image": "https://via.placeholder.com/150?text=Official+Shirt",
+      "image": "https://files.sophie.co.ke/2024/07/971310164_9933_7471.webp",
       "description": "Smart official shirt suitable for work, events, and formal wear.",
       "brand": "Fashion Hub",
       "sku": "FSH-001",
@@ -175,11 +175,11 @@
       "stockQuantity": 16
     },
     {
-      "id": 12,
+      "id": "12",
       "name": "Women's Ankara Dress",
       "price": 3500,
       "categoryId": 4,
-      "image": "https://via.placeholder.com/150?text=Ankara+Dress",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61WWq2lxbdL._UL500_.jpg",
       "description": "Stylish Ankara dress inspired by popular local fashion trends.",
       "brand": "AfriStyle",
       "sku": "FSH-002",
@@ -187,47 +187,47 @@
       "stockQuantity": 9
     },
     {
-      "id": 13,
+      "id": "13",
       "name": "Canvas School Backpack",
       "price": 1800,
       "categoryId": 5,
-      "image": "https://via.placeholder.com/150?text=Backpack",
+      "image": "https://ke.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/31/6868762/1.jpg?7752",
       "description": "Durable everyday backpack for school, work, and travel.",
       "brand": "Safari Gear",
       "sku": "ACC-003",
       "inStock": true,
-      "stockQuantity": 20
+      "stockQuantity": 19
     },
     {
-      "id": 14,
+      "id": "14",
       "name": "Maize Flour 2kg",
       "price": 165,
       "categoryId": 6,
-      "image": "https://via.placeholder.com/150?text=Maize+Flour",
+      "image": "https://greenspoon.co.ke/wp-content/uploads/2024/09/Greenspoon-soko-maize-2-of-1.jpg",
       "description": "Staple unga suitable for preparing ugali at home.",
       "brand": "Jogoo",
       "sku": "GRC-001",
       "inStock": true,
-      "stockQuantity": 50
+      "stockQuantity": 49
     },
     {
-      "id": 15,
+      "id": "15",
       "name": "Sunflower Cooking Oil 1L",
       "price": 340,
       "categoryId": 6,
-      "image": "https://via.placeholder.com/150?text=Cooking+Oil",
+      "image": "https://cdn.mafrservices.com/pim-content/KEN/media/product/34115/1747670403/34115_main.jpg",
       "description": "Everyday cooking oil for home and small restaurant use.",
       "brand": "Fresh Fri",
       "sku": "GRC-002",
       "inStock": true,
-      "stockQuantity": 35
+      "stockQuantity": 34
     },
     {
-      "id": 16,
+      "id": "16",
       "name": "Brookside Long Life Milk 500ml",
       "price": 75,
       "categoryId": 6,
-      "image": "https://via.placeholder.com/150?text=Milk",
+      "image": "https://cdn.mafrservices.com/sys-master-root/h1f/h18/27062188474398/43281_main.jpg",
       "description": "Long life milk for tea, porridge, and daily household use.",
       "brand": "Brookside",
       "sku": "GRC-003",
@@ -235,11 +235,11 @@
       "stockQuantity": 60
     },
     {
-      "id": 17,
+      "id": "17",
       "name": "Nice & Lovely Body Lotion",
       "price": 420,
       "categoryId": 7,
-      "image": "https://via.placeholder.com/150?text=Body+Lotion",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlcJDk1fQHP5zZOv1_e4zFpc9QjlreMLsr9w&s",
       "description": "Moisturizing body lotion for everyday skincare.",
       "brand": "Nice & Lovely",
       "sku": "HBT-001",
@@ -247,40 +247,53 @@
       "stockQuantity": 25
     },
     {
-      "id": 18,
+      "id": "18",
       "name": "Softcare Baby Diapers Medium",
       "price": 980,
       "categoryId": 7,
-      "image": "https://via.placeholder.com/150?text=Diapers",
+      "image": "https://cdn.mafrservices.com/sys-master-root/hf5/h4e/32226725560350/153579_main.jpg?im=Resize=376",
       "description": "Comfortable baby diapers designed for dryness and convenience.",
       "brand": "Softcare",
       "sku": "HBT-002",
       "inStock": true,
-      "stockQuantity": 12
+      "stockQuantity": 11
     },
     {
-      "id": 19,
+      "id": "19",
       "name": "Counter Book A4 200 Pages",
       "price": 180,
       "categoryId": 8,
-      "image": "https://via.placeholder.com/150?text=Counter+Book",
+      "image": "https://cdn.mafrservices.com/sys-master-root/h27/h00/30981790138398/10174_main.jpg?im=Resize=376",
       "description": "A4 counter book for school, office records, and note taking.",
       "brand": "Text Book Centre",
       "sku": "STA-001",
-      "inStock": true,
-      "stockQuantity": 45
+      "inStock": false,
+      "stockQuantity": 0
     },
     {
-      "id": 20,
+      "id": "20",
       "name": "Bic Ballpoint Pens Pack",
       "price": 120,
       "categoryId": 8,
-      "image": "https://via.placeholder.com/150?text=Pens",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSITZJLMct4m5HmIBFFUM_i0bmVS7PmCcdc8g&s",
       "description": "Pack of reliable ballpoint pens for school and office use.",
       "brand": "Bic",
       "sku": "STA-002",
       "inStock": true,
       "stockQuantity": 70
+    },
+    {
+      "name": "Water Flask",
+      "brand": "Stanley",
+      "price": 8000,
+      "stockQuantity": 10,
+      "categoryId": 7,
+      "image": "https://www.stanley1913.com/cdn/shop/files/Web_PNG_Square-The_Quencher_H2.0_FlowState_Tumbler_40OZ_-_Purple_Dust_-_Front.png?v=1770952011&width=1200",
+      "sku": "hgjwef876987",
+      "inStock": true,
+      "description": "cup",
+      "id": "LXRXZecI3fc"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
