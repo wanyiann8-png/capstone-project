@@ -1,4 +1,5 @@
 {
+
   "categories": [
     {
       "id": "1",
@@ -294,6 +295,6 @@
       "description": "cup",
       "id": "LXRXZecI3fc"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
+
 }
