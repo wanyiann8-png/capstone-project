@@ -1,5 +1,6 @@
 const API_BASE_URL = "http://localhost:3000";
 
+
 const productsRow = document.getElementById("productsRow");
 const productsTableBody = document.getElementById("productsTableBody");
 const loadProductsBtn = document.getElementById("loadProductsBtn");
